@@ -46,16 +46,6 @@ export const TEAM_MEMBERS: TeamMember[] = [
     ]
   },
   {
-    id: 'adelberto-ortega',
-    name: 'Lic. Adelberto Ortega Amaya',
-    role: 'Abogado Asociado Senior',
-    specialty: 'Derecho Penal & Delitos de Alta Complejidad',
-    experienceTag: 'Exfiscal de Homicidios del Ministerio Público',
-    image: TEAM_IMAGES.adelberto,
-    bio: 'Abogado con amplia trayectoria profesional y experiencia como Fiscal de Homicidios del Ministerio Público. Su experiencia en la investigación y litigación de delitos de alta complejidad le ha permitido desarrollar una sólida especialización en Derecho Penal, particularmente en la conducción y análisis de casos relacionados con delitos contra la vida y la integridad personal.',
-    keyAreas: ['Delitos contra la Vida y la Integridad', 'Investigación Penal Compleja', 'Defensa Técnica en Audiencias', 'Control de Garantías']
-  },
-  {
     id: 'adrian-ceballos',
     name: 'Lic. Adrián Ceballos Molina',
     role: 'Abogado Litigante',

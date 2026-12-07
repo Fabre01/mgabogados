@@ -112,7 +112,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onOpenCaseEvaluator, 
                 </div>
                 <div className="flex items-center gap-2 mt-0.5">
                   <span className="text-slate-500 text-[11px]">
-                    4 abogados especialistas colegiados en Panamá
+                    {TEAM_MEMBERS.length} abogados especialistas colegiados en Panamá
                   </span>
                   <a href="#equipo" className="text-[11px] text-[#9C7A4A] hover:text-[#0D1B2A] underline font-semibold">
                     Conocer al equipo →

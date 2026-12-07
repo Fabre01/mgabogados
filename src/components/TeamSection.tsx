@@ -17,7 +17,6 @@ export const TeamSection: React.FC<TeamSectionProps> = ({ onBookWithAttorney }) 
     switch (memberId) {
       case 'mitzy-garcia':
         return 'bienes_raices';
-      case 'adelberto-ortega':
       case 'adrian-ceballos':
       case 'luis-chong':
       default:
@@ -44,7 +43,7 @@ export const TeamSection: React.FC<TeamSectionProps> = ({ onBookWithAttorney }) 
         </div>
 
         {/* Team Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {TEAM_MEMBERS.map((member) => (
             <div
               key={member.id}
